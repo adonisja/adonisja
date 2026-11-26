@@ -53,7 +53,7 @@ Tracked how Google Play review sentiment shifted in response to real-world event
 
 ## 🔐 On Security
 
-Security on my projects isn't a separate hobby — it's the audit I run before calling anything done. On AsheFlow that means a documented nine-dimension review of every change: tenant scoping on every query, role gates on every endpoint, no unvalidated `Any` at the request boundary, no exception text leaking to clients, and no PII in logs or response schemas. I'm extending that instinct toward penetration testing and offensive security.
+Security on my projects isn't a separate hobby, it's the audit I run before calling anything done. On AsheFlow that means a documented nine-dimension review of every change: tenant scoping on every query, role gates on every endpoint, no unvalidated `Any` at the request boundary, no exception text leaking to clients, and no PII in logs or response schemas. I'm extending that instinct toward penetration testing and offensive security.
 
 ---
 
@@ -74,4 +74,4 @@ Open to **software engineering and security internships/roles**, and to collabor
 
 ---
 
-<sub>Thanks for visiting 👍🏾 — let's build something.</sub>
+<sub>Thanks for visiting 👍🏾  let's build something.</sub>
